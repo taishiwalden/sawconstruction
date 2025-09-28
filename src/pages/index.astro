@@ -10,11 +10,11 @@ import TestimonialsSection from "@components/sections/testimonials/TestimonialsS
 import PricingSection from "@components/sections/pricing/PricingSection.astro";
 import FAQ from "@components/sections/misc/FAQ.astro";
 import AnnouncementBanner from "@components/ui/banners/AnnouncementBanner.astro";
-import heroImage from "@images/hero-image.avif";
+import heroImage from "@images/gemini-home-1.avif";
 import faqs from "@data/faqs.json";
 import features from "@data/features.json";
 import pricing from "@data/pricing.json";
-import featureImage from "@images/features-image.avif";
+import featureImage from "@images/hero-image-1.avif";
 import construction from "@images/construction-image.avif";
 import tools from "@images/automated-tools.avif";
 import dashboard from "@images/dashboard-image.avif";
@@ -31,14 +31,14 @@ const avatarSrcs: Array<string> = [
 <MainLayout>
   <AnnouncementBanner
     btnId="dismiss-button"
-    btnTitle="Explore SAW Construction on Yelp"
+    btnTitle="SAW Construction on Yelp"
     url="https://github.com/mearashadowfax/ScrewFast"
   />
 
   <HeroSection
-    title=`Equip Your Projects with <span
-        class="text-yellow-500 dark:text-yellow-400">SAW Construction</span>`
-    subTitle="Top-quality hardware tools and expert construction services for every project need."
+    title=`Building Strength Where <span
+        class="text-yellow-500 dark:text-yellow-400">Land Meets Water</span>`
+    subTitle="SAW Construction specializes in dive work, dock repair, maintenance, and fence building for Seattle’s waterfront and residential properties. With over 7 years of proven expertise, we deliver durable results that stand the test of time."
     primaryBtn="Explore Our Services"
     primaryBtnURL="/services"
     secondaryBtn="Contact Us"
@@ -47,7 +47,7 @@ const avatarSrcs: Array<string> = [
     avatars={avatarSrcs}
     rating=`<span class="font-bold">4.8</span> / 5`
     starCount={4}
-    reviews=`From Over <span class="font-bold">1.2k</span> Reviews`
+    reviews=`From Over <span class="font-bold">1.1k</span> Reviews`
     src={heroImage}
     alt="Stack of ScrewFast product boxes containing assorted hardware tools"
   />
